@@ -11,13 +11,8 @@ information the game uses, where it is kept, and the choices you have.
 
 ## The short version
 
-- **You don't need an account.** No email, password, phone number, real name or
-  other personal details are ever requested.
 - **Your progress stays on your device.** We do not run any servers and we do
   not receive your game data.
-- **No ads, no analytics, no tracking.** PIKO contains no advertising, analytics,
-  crash-reporting or tracking software, and it does not track you across other
-  apps or websites.
 - **Leaderboards are optional.** If you choose to use Apple Game Center (iPhone)
   or Google Play Games (Android), your score is shared with that service so you
   can be ranked. Apple and Google operate those services under their own
