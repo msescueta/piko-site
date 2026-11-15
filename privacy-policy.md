@@ -1,7 +1,7 @@
 # PIKO – The Pinoy Game: Privacy Policy
 
 **Effective date:** November 8, 2026
-**Developer:** Kel Escueta
+**Developer:** Michael Escueta
 **Contact:** brandindigitalads@gmail.com
 
 PIKO – The Pinoy Game ("PIKO", "the game", "we") is a casual game inspired by

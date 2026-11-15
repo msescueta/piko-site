@@ -55,7 +55,7 @@ def page(title, body, rel=""):
 <main><div class="card">
 {body}
 </div></main>
-<footer>© 2026 Kel Escueta · <a href="{rel}privacy/">Privacy Policy</a> · <a href="mailto:brandindigitalads@gmail.com">brandindigitalads@gmail.com</a></footer>
+<footer>© 2026 Michael Escueta · <a href="{rel}privacy/">Privacy Policy</a> · <a href="mailto:brandindigitalads@gmail.com">brandindigitalads@gmail.com</a></footer>
 </body>
 </html>
 """
