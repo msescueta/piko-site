@@ -36,8 +36,8 @@ PIKO (everything).
 
 ## Apple Game Center and Google Play Games (optional)
 
-PIKO offers an all-time leaderboard through **Apple Game Center** on iOS and
-**Google Play Games Services** on Android. Using it is optional: the whole game
+PIKO offers an all-time leaderboard through **Apple Game Center** on iOS
+and **Google Play Games Services** on Android. Using it is optional: the whole game
 is playable without signing in.
 
 If you are signed in to Game Center or Play Games:
@@ -70,13 +70,24 @@ on your device from your own progress and leaderboard rank. No push service is
 used and nothing is sent to us. You can turn them off at any time
 in **Settings → Reminders** or in your phone's notification settings.
 
+## News from PIKO
+
+When PIKO opens, it downloads a small public file from the PIKO website
+(msescueta.github.io, hosted by GitHub Pages) to check for news, such as a new
+version of the game. If there is news, PIKO shows it once and, if reminders are
+on, may show it as a notification. The request contains no information about
+you or your progress. As with any website, GitHub receives your device's IP
+address in order to deliver the file:
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
 ## Permissions
 
 PIKO does **not** request access to your camera, microphone, location, contacts,
 photos or files. PIKO asks for permission to show notifications, used only for
-the optional reminders described above. On Android, the game uses the standard permissions for
-vibration (for touch feedback), audio settings (for game sound) and internet
-access (only for the optional Play Games leaderboard).
+the optional reminders and news described above. On Android, the game uses the
+standard permissions for vibration (for touch feedback), audio settings (for
+game sound) and internet access (for the optional Play Games leaderboard and to
+check for news).
 
 ## Children
 
@@ -91,7 +102,8 @@ Android).
 
 We do not sell, rent or share personal information. Apart from the optional
 leaderboard score described above, PIKO does not send information off your
-device.
+device. (Checking for news only downloads a public file; it sends nothing about
+you.)
 
 ## Data retention and deletion
 
