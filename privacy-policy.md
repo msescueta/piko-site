@@ -1,6 +1,6 @@
 # PIKO – The Pinoy Game: Privacy Policy
 
-**Effective date:** November 8, 2026
+**Effective date:** November 26, 2026
 **Developer:** Michael Escueta
 **Contact:** brandindigitalads@gmail.com
 
@@ -26,7 +26,8 @@ remember your progress between sessions:
 | Information | Why |
 |---|---|
 | Levels unlocked, and for each level you completed: best score, best accuracy, best time and number of completions | To keep your progress, show your stars and best scores, and unlock the next level |
-| Settings: music on/off, sound effects on/off, vibration on/off | To remember your preferences |
+| Settings: music on/off, sound effects on/off, vibration on/off, reminders on/off, character (Boy or Girl) | To remember your preferences |
+| Your last known leaderboard rank | So a reminder can tell you if other players moved past you |
 | A random anonymous player ID created on your device | To identify "this player" on this device without any account. It contains no personal information and is not sent anywhere |
 
 This information is not sent to us or to any third party. It is removed when
@@ -60,10 +61,20 @@ or Google under their own terms and privacy policies:
 You can sign out of, or limit, Game Center in your iPhone's **Settings → Game
 Center**, and Play Games in the **Google Play Games** settings on Android.
 
+## Reminder notifications (optional)
+
+After you clear your first level, PIKO asks whether it may send you a few
+reminders a week (for example, "Level 5 is waiting!" or "You're 12th
+globally"). These are **local notifications**: they are created and scheduled
+on your device from your own progress and leaderboard rank. No push service is
+used and nothing is sent to us. You can turn them off at any time
+in **Settings → Reminders** or in your phone's notification settings.
+
 ## Permissions
 
 PIKO does **not** request access to your camera, microphone, location, contacts,
-photos or files. On Android, the game uses the standard permissions for
+photos or files. PIKO asks for permission to show notifications, used only for
+the optional reminders described above. On Android, the game uses the standard permissions for
 vibration (for touch feedback), audio settings (for game sound) and internet
 access (only for the optional Play Games leaderboard).
 
