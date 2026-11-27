@@ -28,7 +28,7 @@ h2{font-size:1.25rem;margin:1.6em 0 .4em;color:var(--blue)}
 a{color:var(--blue);font-weight:700}
 @media (prefers-color-scheme:dark){a{color:#8FB0FF}}
 table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.95rem;display:block;overflow-x:auto}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word;hyphens:manual;min-width:7em}
 th{background:rgba(43,96,255,.08)}
 ul{padding-left:1.2em}
 .muted{color:var(--soft);font-size:.95rem}

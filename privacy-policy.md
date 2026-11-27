@@ -168,10 +168,10 @@ own privacy policy:
 
 | Service | Provider | Purpose | Data involved | Privacy policy |
 |---|---|---|---|---|
-| Google AdMob (Google Mobile Ads SDK and User Messaging Platform) | Google | Showing ads and asking for ad consent | Advertising ID, IP address, device and app information, ad interactions, consent choices | https://policies.google.com/privacy |
-| Google Play Games Services (Android, optional) | Google | Leaderboard | Total score, nickname, rank | https://policies.google.com/privacy |
-| Apple Game Center (iPhone, optional) | Apple | Leaderboard | Total score, nickname, rank | https://www.apple.com/legal/privacy/ |
-| GitHub Pages | GitHub | Hosting the news file and this website | IP address (to deliver the file) | https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement |
+| Google AdMob (Google Mobile Ads SDK and User Messaging Platform) | Google | Showing ads and asking for ad consent | Advertising ID, IP address, device and app information, ad interactions, consent choices | [Google Privacy Policy](https://policies.google.com/privacy) |
+| Google Play Games Services (Android, optional) | Google | Leaderboard | Total score, nickname, rank | [Google Privacy Policy](https://policies.google.com/privacy) |
+| Apple Game Center (iPhone, optional) | Apple | Leaderboard | Total score, nickname, rank | [Apple Privacy Policy](https://www.apple.com/legal/privacy/) |
+| GitHub Pages | GitHub | Hosting the news file and this website | IP address (to deliver the file) | [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
 
 ## Permissions
 
